@@ -7,7 +7,7 @@
 git clone https://github.com/username/project-template.git scapesync-frontend
 
 # 2. Go inside project
-cd scapesync-frontend
+cd project
 
 # 3. Remove old git history
 rm -rf .git
@@ -16,7 +16,7 @@ rm -rf .git
 rm package-lock.json
 
 # 5. Update package.json name manually:
-#    "name": "scapesync-frontend"
+#    "name": "my-frontend"
 
 # 6. Install fresh dependencies
 npm install

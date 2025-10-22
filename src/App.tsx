@@ -1,14 +1,14 @@
-import {Button} from '@heroui/react';
+import {RouterProvider} from 'react-router';
+import {router} from './routes/Routes';
+import Providers from './context/Providers';
 
 function App() {
   return (
-    <div className="text-center">
-      <h3 className="text-red-400">Hello</h3>
-
-      <Button color="primary" variant="shadow">
-        Hero UI Installed Successfully
-      </Button>
-    </div>
+    <>
+      <Providers>
+        <RouterProvider router={router} />,
+      </Providers>
+    </>
   );
 }
 
